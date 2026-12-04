@@ -5,8 +5,8 @@
       "type": "Feature",
       "properties": {
         "name": "Ville-Haute (Historic City Centre)",
-        "crowd_level": 77,
-        "trend": "+5% last 20 min",
+        "crowd_level": 75,
+        "trend": "+1% last 20 min",
         "trend_type": "up",
         "reason": "Commuter tram transit & retail activity"
       },
@@ -42,9 +42,9 @@
       "type": "Feature",
       "properties": {
         "name": "Gare",
-        "crowd_level": 83,
-        "trend": "+4% last 20 min",
-        "trend_type": "up",
+        "crowd_level": 88,
+        "trend": "-2% last 20 min",
+        "trend_type": "down",
         "reason": "High commuter train/tram interchange"
       },
       "geometry": {
@@ -79,9 +79,9 @@
       "type": "Feature",
       "properties": {
         "name": "Kirchberg",
-        "crowd_level": 91,
-        "trend": "+8% last 20 min",
-        "trend_type": "up",
+        "crowd_level": 85,
+        "trend": "-5% last 20 min",
+        "trend_type": "down",
         "reason": "Peak business & institutional commuter rush"
       },
       "geometry": {
@@ -116,9 +116,9 @@
       "type": "Feature",
       "properties": {
         "name": "Limpertsberg",
-        "crowd_level": 42,
-        "trend": "+4% last 20 min",
-        "trend_type": "up",
+        "crowd_level": 44,
+        "trend": "-1% last 20 min",
+        "trend_type": "down",
         "reason": "School and university rush hour"
       },
       "geometry": {
@@ -153,8 +153,8 @@
       "type": "Feature",
       "properties": {
         "name": "Grund & Clausen",
-        "crowd_level": 32,
-        "trend": "+1% last 20 min",
+        "crowd_level": 27,
+        "trend": "+0% last 20 min",
         "trend_type": "up",
         "reason": "Normal local flow"
       },
@@ -190,9 +190,9 @@
       "type": "Feature",
       "properties": {
         "name": "Belair & Merl",
-        "crowd_level": 31,
-        "trend": "-6% last 20 min",
-        "trend_type": "down",
+        "crowd_level": 38,
+        "trend": "+1% last 20 min",
+        "trend_type": "up",
         "reason": "School drop-off & exit traffic"
       },
       "geometry": {
@@ -227,9 +227,9 @@
       "type": "Feature",
       "properties": {
         "name": "Gasperich / Cloche d'Or",
-        "crowd_level": 79,
-        "trend": "+1% last 20 min",
-        "trend_type": "up",
+        "crowd_level": 77,
+        "trend": "-3% last 20 min",
+        "trend_type": "down",
         "reason": "Commuter traffic & business park inflow"
       },
       "geometry": {
@@ -264,9 +264,9 @@
       "type": "Feature",
       "properties": {
         "name": "Bonnevoie",
-        "crowd_level": 59,
-        "trend": "-5% last 20 min",
-        "trend_type": "down",
+        "crowd_level": 61,
+        "trend": "+6% last 20 min",
+        "trend_type": "up",
         "reason": "Commuter artery to Gare central"
       },
       "geometry": {
